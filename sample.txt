@@ -1,0 +1,1 @@
+Cybersecurity helps protect computers and information. Strong passwords help protect accounts. Python reads files and counts words. Python is useful for students learning programming.\n
